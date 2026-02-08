@@ -1,4 +1,4 @@
-# RuneScape Bonds vs S&P 500 Correlation Analysis
+# RuneScape 3 Bonds vs S&P 500 Correlation Analysis
 
 ## Project Overview
 
